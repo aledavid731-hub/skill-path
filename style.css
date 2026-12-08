@@ -1,0 +1,404 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f9ff;
+    color: #252443;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #6554d9;
+    text-decoration: none;
+}
+
+.logo span {
+    color: orange;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    margin: 0 10px;
+}
+
+.nav-btn, .primary-btn {
+    background: #6554d9;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* Hero Section */
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 10%;
+    background: #f0edff;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tag {
+    color: #6554d9;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #6554d9;
+}
+
+.hero-content p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.secondary-btn {
+    padding: 12px 18px;
+    border: 1px solid #6554d9;
+    color: #6554d9;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.hero-note {
+    margin-top: 25px;
+    color: #777;
+    font-size: 13px;
+}
+
+/* Statistics */
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding: 30px;
+    background: white;
+    flex-wrap: wrap;
+}
+
+.stat-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.stat-box i {
+    color: #6554d9;
+    font-size: 28px;
+}
+
+.stat-box p {
+    color: #777;
+    font-size: 13px;
+}
+
+/* Common Sections */
+
+.section {
+    padding: 65px 10%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #777;
+}
+
+/* Career Cards */
+
+.career-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.career-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.career-icon {
+    font-size: 25px;
+    margin-bottom: 18px;
+    color: #6554d9;
+}
+
+.green .career-icon {
+    color: green;
+}
+
+.orange .career-icon {
+    color: orange;
+}
+
+.blue .career-icon {
+    color: blue;
+}
+
+.level {
+    font-size: 10px;
+    color: #888;
+}
+
+.career-card h3 {
+    margin: 12px 0;
+    font-size: 17px;
+}
+
+.career-card p {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.6;
+    min-height: 65px;
+}
+
+.career-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.career-bottom span {
+    color: #777;
+    font-size: 12px;
+}
+
+.career-bottom button {
+    background: #6554d9;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Roadmap */
+
+.roadmap-panel,
+.progress-panel {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.roadmap-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.small-label {
+    color: #888;
+    font-size: 11px;
+}
+
+.roadmap-header h3 {
+    margin-top: 8px;
+}
+
+.roadmap-badge {
+    background: #eeeaff;
+    color: #6554d9;
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 35px 10px;
+}
+
+.empty-state i {
+    color: #6554d9;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.empty-state p {
+    color: #777;
+    margin: 12px 0;
+}
+
+.empty-state a {
+    color: #6554d9;
+    text-decoration: none;
+}
+
+/* Skills */
+
+.skill-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #f5f3ff;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 7px;
+}
+
+.skill-item input {
+    accent-color: #6554d9;
+    cursor: pointer;
+}
+
+.skill-item label {
+    cursor: pointer;
+}
+
+.skill-item input:checked + label {
+    text-decoration: line-through;
+    color: #888;
+}
+
+/* Progress */
+
+.progress-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.progress-top h3 {
+    margin-top: 10px;
+}
+
+.progress-icon {
+    background: #fff0d9;
+    color: orange;
+    padding: 18px;
+    border-radius: 50%;
+    font-size: 22px;
+}
+
+.progress-bar {
+    height: 12px;
+    background: #e5e2f5;
+    border-radius: 10px;
+    margin: 25px 0 15px;
+}
+
+#progress-fill {
+    width: 0%;
+    height: 100%;
+    background: #6554d9;
+    border-radius: 10px;
+}
+
+.progress-bottom {
+    display: flex;
+    justify-content: space-between;
+    color: #777;
+    font-size: 13px;
+}
+
+/* Footer */
+
+footer {
+    background: #252443;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer p {
+    margin: 12px 0;
+    color: #ccc;
+}
+
+footer small {
+    color: #aaa;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    .career-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        padding: 20px 4%;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .career-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+
+    .stats {
+        gap: 25px;
+    }
+}
